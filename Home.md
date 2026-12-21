@@ -4,6 +4,7 @@
   <p><strong>Auditable server deployment history</strong></p>
   <p>
     <a href="https://rackledger.ahmershah.dev/">Live demo</a> &nbsp;&middot;&nbsp;
+    <a href="https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/">Project page</a> &nbsp;&middot;&nbsp;
     <a href="https://github.com/ahmershahdev/rackledger">Source code</a> &nbsp;&middot;&nbsp;
     <a href="https://github.com/ahmershahdev/rackledger/releases/latest">Latest release</a>
   </p>
@@ -18,6 +19,10 @@ RackLedger records server deployment history, execution steps and recurring fail
 - [Operations and security](Operations-and-security)
 - [Release audit and coverage](https://github.com/ahmershahdev/rackledger/blob/main/docs/release-audit.md)
 - [Contribution guide](https://github.com/ahmershahdev/rackledger/blob/main/CONTRIBUTING.md)
+
+## Walkthrough and engineering notes
+
+[Narrated walkthrough (1:47)](https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/walkthrough-720.mp4) · [Case study (6 min)](https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/case-study.html) · [Engineering article (7 min)](https://ahmershahdev.github.io/ahmershahdev/projects/rackledger/article.html) · [Artifact Hub container package](https://artifacthub.io/packages/container/rackledger/rackledger)
 
 ## Preview
 
