@@ -12,6 +12,12 @@
 
 RackLedger records server deployment history, execution steps and recurring failures. SHA-256 hash links preserve verifiable evidence; a microversioned HTTP API, Python client and OpenStackClient extension expose the records.
 
+## Source mirrors
+
+GitHub is the canonical source and release repository. Source and release tags are also available at [GitLab](https://gitlab.com/ahmershahdev/rackledger), [Codeberg](https://codeberg.org/ahmershahdev/rackledger) and [Bitbucket](https://bitbucket.org/ahmershahdev/rackledger).
+
+The [Artifact Hub container package](https://artifacthub.io/packages/container/rackledger/rackledger) has the Signed and Verified Publisher badges.
+
 ## Guide
 
 - [Installation and configuration](Installation-and-configuration)
