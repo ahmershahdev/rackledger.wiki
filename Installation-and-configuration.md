@@ -20,9 +20,9 @@ See the [configuration table and Docker instructions](https://github.com/ahmersh
 ## Published container
 
 ```sh
-docker run --rm -p 127.0.0.1:8000:8000 ghcr.io/ahmershahdev/rackledger:v1.0.1
+docker run --rm -p 127.0.0.1:8000:8000 ghcr.io/ahmershahdev/rackledger:v1.0.2
 ```
 
 This starts the sample dashboard with temporary SQLite storage. Use Docker Compose and PostgreSQL for persistent deployment data. The checksummed offline image is available from the [latest GitHub release](https://github.com/ahmershahdev/rackledger/releases/latest).
 
-The image repository is eligible for container discovery through Artifact Hub at `oci://ghcr.io/ahmershahdev/rackledger`.
+The image repository includes Artifact Hub metadata at `oci://ghcr.io/ahmershahdev/rackledger`. Release images are signed with Sigstore. See the [container package guide](https://github.com/ahmershahdev/rackledger/blob/main/docs/artifacthub/README.md) for verification commands, screenshots and release history.
